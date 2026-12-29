@@ -1,0 +1,253 @@
+{
+ "property": {
+  "name": "East Malta Ranch",
+  "acres": 11689,
+  "deededAcres": 8569,
+  "blmLeaseAcres": 3120,
+  "grasslandAcres": 5780,
+  "irrigatedAcres": 1143,
+  "drylandAcres": 1646,
+  "price": "$13,200,000",
+  "county": "Phillips County, Montana",
+  "brokerage": "United Country Northwest Realty & Auction",
+  "listingUrl": "https://www.northwestranchland.com/properties/mt/east-malta-ranch-phillips-county-montana/1151343/",
+  "elevationRangeFt": [
+   2208,
+   2661
+  ],
+  "reservoirAcres": 66,
+  "beaverCreekWaterAcres": 38,
+  "gisAcres": 11553,
+  "mappedTenureAcres": {
+   "deeded": 8481,
+   "blmLease": 3088
+  }
+ },
+ "origin": {
+  "lon": -107.565,
+  "lat": 48.345,
+  "mPerDegLon": 74126.47026683716,
+  "mPerDegLat": 111198.17180429674,
+  "baseElevationM": 673.14
+ },
+ "inner": {
+  "minE": -6336.0,
+  "maxE": 6336.0,
+  "minN": -6336.0,
+  "maxN": 6336.0,
+  "nx": 1057,
+  "nz": 1057,
+  "step": 12.0,
+  "minElevM": 670.8955078125,
+  "maxElevM": 869.558837890625
+ },
+ "outer": {
+  "minE": -48000.0,
+  "maxE": 48000.0,
+  "minN": -48000.0,
+  "maxN": 48000.0,
+  "nx": 1001,
+  "nz": 1001,
+  "step": 96.0,
+  "minElevM": 642.1188354492188,
+  "maxElevM": 931.7141723632812,
+  "holeCol0": 434,
+  "holeCol1": 566,
+  "holeRow0": 434,
+  "holeRow1": 566
+ },
+ "blockSize": 2112.0,
+ "blocks": [
+  [
+   1,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   3,
+   2
+  ]
+ ],
+ "chm": {
+  "nx": 1408,
+  "nz": 1408,
+  "maxHeightM": 25.5
+ },
+ "trees": {
+  "heightScale": 1.0,
+  "coreScale": 0.52,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 42893,
+  "shrubCount": 102076,
+  "hydroSegments": 1234,
+  "roadsCount": 337,
+  "buildingsCount": 104
+ },
+ "qualityAudit": {
+  "totalTrees": 42893,
+  "sagebrushClumps": 102076,
+  "onRanchTrees": 16906,
+  "onRanchSagebrush": 48497,
+  "crownsDetected": 281069,
+  "russianOliveBuffaloberry": 869,
+  "shelterbeltAshElm": 2003,
+  "cottonwood": 419,
+  "sagebrushGreasewood": 102076,
+  "willowChokecherry": 39602,
+  "crownsTouchingBeaverCreekAndOldChannels": 0,
+  "crownsTouchingCanals": 0,
+  "crownsTouchingSeasonalDraws": 0,
+  "crownsTouchingPondsAndReservoirs": 0,
+  "crownsTouchingRoofs": 0,
+  "waterPolygonsChecked": 434,
+  "streamSegmentsChecked": 1234,
+  "roofsChecked": 209
+ },
+ "anchors": {
+  "highPoint": [
+   5476.0,
+   2884.0
+  ],
+  "headquarters": [
+   -3050,
+   420
+  ],
+  "reservoir": [
+   -4330,
+   -960
+  ],
+  "creek": [
+   -1683.0,
+   -2262.2
+  ],
+  "creekNorth": [
+   -1313.3,
+   844.9
+  ],
+  "fields": [
+   -2350,
+   -1500
+  ],
+  "hay": [
+   -1500,
+   -1750
+  ],
+  "dryland": [
+   -4400,
+   350
+  ],
+  "colonyPond": [
+   -2977,
+   568
+  ],
+  "stockPonds": [
+   [
+    2906,
+    2214
+   ],
+   [
+    3583,
+    -694
+   ],
+   [
+    2927,
+    2126
+   ],
+   [
+    3307,
+    -2540
+   ]
+  ],
+  "farmsteads": [
+   [
+    -3040,
+    -2372
+   ],
+   [
+    -4082,
+    -752
+   ]
+  ],
+  "coulees": [
+   {
+    "name": "Crooks Coulee",
+    "at": [
+     2300,
+     130
+    ]
+   },
+   {
+    "name": "Gilbertson Coulee",
+    "at": [
+     2300,
+     980
+    ]
+   },
+   {
+    "name": "Thomas Coulee",
+    "at": [
+     3262,
+     3939
+    ]
+   }
+  ],
+  "lease": [
+   3300,
+   2300
+  ],
+  "malta": [
+   -22927,
+   1635
+  ],
+  "bowdoin": [
+   -7300,
+   6400
+  ],
+  "larbHills": [
+   13417,
+   93
+  ]
+ },
+ "sources": [
+  "USGS 3DEP lidar DEM (Montana DNRC phase 1, 2018)",
+  "USDA NAIP June 30, 2025",
+  "Montana cadastral parcels",
+  "BLM grazing allotments and surface ownership",
+  "Broker's public Land id map",
+  "Meta / WRI canopy height v2",
+  "Copernicus Sentinel-2",
+  "LANDFIRE vegetation types",
+  "USGS NHD, re-traced on lidar and photo",
+  "FEMA / ORNL USA Structures",
+  "OpenStreetMap"
+ ]
+}
